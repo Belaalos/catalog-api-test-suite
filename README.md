@@ -15,8 +15,8 @@ API tests for [dummyjson.com](https://dummyjson.com), a free fake REST API. Writ
 ## Run it
 
 ```bash
-git clone https://github.com/Belaalos/dummyjson-api-tests.git
-cd dummyjson-api-tests
+git clone https://github.com/Belaalos/catalog-api-test-suite.git
+cd catalog-api-test-suite
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 pytest                 # everything
