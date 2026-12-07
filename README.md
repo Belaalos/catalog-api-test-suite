@@ -1,5 +1,7 @@
 # DummyJSON API tests (pytest + requests)
 
+![CI](https://github.com/Belaalos/catalog-api-test-suite/actions/workflows/tests.yml/badge.svg)
+
 API tests for [dummyjson.com](https://dummyjson.com), a free fake REST API. Written in Python with pytest and requests, with JSON schema checks on the product response and an HTML report.
 
 ## Coverage
